@@ -66,3 +66,4 @@ Watch the output meter on the Audio Out module and trim each oscillator's level 
 Phase Plant is a trademark of Kilohearts AB. This page is an independent quick-start reference and is not affiliated with or endorsed by Kilohearts. Feature names and shortcuts may change between plugin versions.
 
 <!-- m:9267fd802c -->
+
